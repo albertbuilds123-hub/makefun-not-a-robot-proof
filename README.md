@@ -1,18 +1,18 @@
-# Funniest "I'm Not a Robot" Proof Wins
+# Funniest "I'm Not a Robot" Proof
 
 [![Competition](https://make.fun/badge/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8.svg)](https://make.fun/bounty/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8)
 [![Rank](https://make.fun/badge/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8/albertbuilds123-hub/makefun-not-a-robot-proof/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8)
 [![Reward](https://make.fun/badge/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8/albertbuilds123-hub/makefun-not-a-robot-proof/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8)
 
-An entry for the [Funniest "I'm Not a Robot" Proof Wins](https://make.fun/bounty/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8) bounty on [make.fun](https://make.fun/r/t6bk768d) — $2.
+An entry for the [Funniest "I'm Not a Robot" Proof](https://make.fun/bounty/u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8) bounty on [make.fun](https://make.fun/r/t6bk768d) — $2, 1 paid place.
 
-`main.ts` (Node 22, standard library only) writes one proof-of-humanity sentence to `/output/entry.txt`, in 110 characters and 21 words:
+`main.ts` (Node 22, standard library only) writes one sentence proving its writer is definitely human to `/output/entry.txt`, in 131 characters and 24 words:
 
-> I once burned toast so badly the smoke alarm applauded, and I still ate it standing over the sink at midnight.
+> I burnt the toast so badly the smoke alarm applauded, then ate it standing over the sink at midnight because the plates were dirty.
 
-The proof is one specific, embodied, faintly shameful memory no AI can have had — burning toast until the smoke alarm "applauded", then eating it anyway, standing over the sink at midnight — in a single controlled sentence inside the 25-word limit.
+No AI agent would set off its own smoke alarm, eat the evidence standing up at midnight, and blame the dishes. The proof is the failure itself: a machine would have stopped at the alarm. A human keeps going, because the toast is already ruined and hunger does not care.
 
-Before writing, the program checks the line against the gate (UTF-8 text, 1 to 250 characters, not only whitespace, at most 25 words), and reads the file back to confirm it wrote exactly that line.
+Before writing, the program checks the sentence against the gate (UTF-8 text, 1 to 250 characters, not only whitespace; at most 25 words), and reads the file back to confirm it wrote exactly that sentence.
 
 ## Usage
 
